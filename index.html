@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081321">
+  <title>Cricket Logic | Join the Cricket Community</title>
+  <meta name="description" content="Join Cricket Logic on Telegram for cricket updates, match discussions and community content.">
+  <meta property="og:title" content="Cricket Logic — Join Our Telegram">
+  <meta property="og:description" content="Cricket updates, match discussions and a community for fans. Join free on Telegram.">
+  <meta property="og:type" content="website">
+  <style>
+    :root { color-scheme: dark; --bg:#07111f; --panel:#101e30; --gold:#ffd447; --muted:#b8c5d6; --blue:#229ed9; }
+    * { box-sizing:border-box }
+    body { margin:0; min-height:100vh; font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; color:#f8fafc;
+      background: radial-gradient(ellipse at 50% 0%, #1c3552 0%, var(--bg) 58%); }
+    .wrap { width:min(100% - 32px, 760px); margin:0 auto; padding:28px 0 40px; }
+    header { display:flex; align-items:center; justify-content:center; gap:12px; margin:8px 0 26px; }
+    .logo { width:48px; height:48px; display:grid; place-items:center; border:1px solid #53657a; border-radius:14px; background:#14263b; font-size:26px; }
+    .brand { font-weight:900; letter-spacing:.11em; font-size:clamp(19px,4vw,25px); }
+    .brand span { color:var(--gold) }
+    .hero { position:relative; overflow:hidden; padding:clamp(28px,7vw,58px) 22px; border:1px solid #2b4058; border-radius:26px;
+      background:linear-gradient(145deg,rgba(24,49,75,.96),rgba(8,19,33,.98)); box-shadow:0 22px 70px #0008; text-align:center; }
+    .hero:before { content:""; position:absolute; inset:0; opacity:.22; pointer-events:none;
+      background:repeating-linear-gradient(115deg,transparent 0 34px,#9bb8d0 35px,transparent 36px 72px); mask-image:linear-gradient(to bottom,black,transparent 70%); }
+    .content { position:relative; z-index:1 }
+    .eyebrow { display:inline-block; padding:7px 12px; border:1px solid #61758b; border-radius:99px; color:#dbeafe; font-size:12px; letter-spacing:.12em; font-weight:800; }
+    h1 { margin:22px 0 10px; font-size:clamp(36px,9vw,66px); line-height:.98; letter-spacing:-.045em; font-weight:950; }
+    h1 span { color:var(--gold) }
+    .sub { max-width:540px; margin:18px auto 0; color:#d1dbe7; font-size:clamp(16px,3.7vw,19px); line-height:1.6; }
+    .cta { display:flex; align-items:center; justify-content:center; gap:11px; width:min(100%,430px); margin:30px auto 0; padding:18px 20px;
+      border-radius:14px; background:var(--blue); color:white; text-decoration:none; font-weight:900; font-size:17px;
+      box-shadow:0 9px 28px #229ed955; transition:transform .15s,filter .15s; }
+    .cta:hover { transform:translateY(-2px); filter:brightness(1.08) }
+    .cta:focus-visible { outline:3px solid white; outline-offset:4px }
+    .small { margin:13px 0 0; color:#b9c8d8; font-size:13px }
+    .features { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:18px 0 0; }
+    .feature { padding:17px 10px; border:1px solid #263b52; border-radius:16px; background:#0e1c2c; }
+    .feature b { display:block; margin-bottom:6px; color:var(--gold); font-size:14px }
+    .feature span { color:var(--muted); font-size:12px; line-height:1.4 }
+    .note { margin:24px auto 0; max-width:560px; color:#93a6bb; font-size:12px; line-height:1.55; }
+    footer { text-align:center; color:#71849a; font-size:12px; margin-top:24px }
+    @media(max-width:520px) { .features { grid-template-columns:1fr; } .feature { display:flex; align-items:center; gap:12px; text-align:left; } .feature b { min-width:105px; margin:0; } }
+  </style>
+  <!-- OPTIONAL: Add your Meta Pixel base code here after creating a Pixel in Events Manager. -->
+</head>
+<body>
+  <main class="wrap">
+    <header aria-label="Cricket Logic">
+      <div class="logo" aria-hidden="true">🏏</div>
+      <div class="brand">CRICKET <span>LOGIC</span></div>
+    </header>
+
+    <section class="hero">
+      <div class="content">
+        <div class="eyebrow">FOR THE LOVE OF THE GAME</div>
+        <h1>CRICKET IS<br><span>MORE THAN A GAME.</span></h1>
+        <p class="sub">Get closer to the action with cricket updates, match discussions and a community that lives and breathes cricket.</p>
+        <a class="cta" id="telegram-cta"
+           href="https://t.me/+ndoT0M2RsNEyMzI1"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Join the Cricket Logic Telegram channel">
+          <span aria-hidden="true">✈</span> JOIN OUR TELEGRAM
+        </a>
+        <p class="small">Free to join · Cricket fans welcome</p>
+      </div>
+    </section>
+
+    <section class="features" aria-label="What you'll find">
+      <div class="feature"><b>🏏 Cricket updates</b><span>Stay connected with the game.</span></div>
+      <div class="feature"><b>💬 Match discussions</b><span>Join the conversation with fans.</span></div>
+      <div class="feature"><b>🔥 Fan community</b><span>Share your passion for cricket.</span></div>
+    </section>
+
+    <p class="note">Cricket Logic is a fan community. Content is for information and discussion; no match result or outcome is guaranteed.</p>
+    <footer>© <span id="year"></span> Cricket Logic</footer>
+  </main>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Basic outbound-click tracking. Add your Meta Pixel base code in the head,
+    // then this will send a custom event when a visitor clicks the Telegram CTA.
+    document.getElementById('telegram-cta').addEventListener('click', function () {
+      if (typeof fbq === 'function') fbq('track', 'Lead', {content_name: 'Telegram channel join'});
+    });
+  </script>
+</body>
+</html>
